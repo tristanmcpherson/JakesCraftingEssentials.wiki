@@ -1,4 +1,3 @@
-# Recipes
 ## All recipes can be customized to change amount of output product.
 
 ![](http://minecraftrecipedesigner.com/creations/183281.png)
