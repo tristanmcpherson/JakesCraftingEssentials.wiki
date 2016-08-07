@@ -1,3 +1,3 @@
 Welcome to the JakesCraftingEssentials wiki!
 
-This mod provides useful crafting recipes,Items and more to Minecraft
+This mod provides useful crafting recipes, items, and more to Minecraft
